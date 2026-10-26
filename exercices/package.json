@@ -1,0 +1,16 @@
+{
+  "type": "module",
+  "scripts": {
+    "test": "tsx --test \"*/solution.test.ts\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@types/node": "^24",
+    "@valkey/valkey-glide": "2.5.1",
+    "mongodb": "7.6.0"
+  },
+  "devDependencies": {
+    "tsx": "4.23.13",
+    "typescript": "7.0.2"
+  }
+}
